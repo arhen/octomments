@@ -27,7 +27,7 @@
   },
   "homepage": "https://github.com/krasimir/octomments",
   "devDependencies": {
-    "@babel/core": "7.8.0",
+    "@babel/core": "7.29.6",
     "@babel/preset-env": "7.7.7",
     "@rollup/plugin-commonjs": "11.0.1",
     "@rollup/plugin-node-resolve": "7.0.0",
